@@ -1,6 +1,6 @@
 # Saxophon-Einstieg
 
-Lern-App für Saxophon-Anfänger: neun Lektionen mit Vorlesestimme, Griffbilder, Lieder zum Mitspielen, Griff-Quiz und Stimmgerät per Mikrofon. Reines HTML/JS ohne Build-Schritt, gemacht für Tablet und Smartphone.
+Lern-App für Saxophon-Anfänger: zehn Lektionen mit Vorlesestimme, Griffbilder, Lieder zum Mitspielen, Griff-Quiz und Stimmgerät per Mikrofon. Reines HTML/JS ohne Build-Schritt, gemacht für Tablet und Smartphone.
 
 - `index.html`: die ganze App
 - `audio/`: vorproduzierte Vorlesetexte (Frauen- und Männerstimme). Die Startzeiten der Abschnitte stehen in `index.html` unter `CUES`. Wer einen Lektionstext ändert, muss die Aufnahme neu erzeugen.

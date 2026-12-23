@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <title>Saxophon lernen</title>
-<meta name="claude:search" content="Saxophon-Lern-App für absolute Anfänger auf Deutsch. Neun kurze Lektionen vom Zusammenbau bis zum ersten Blues, mit gezeichnetem Saxophon, das die Griffe zeigt, Noten zum Mitspielen, Vorspielfunktion, Vorlesestimme für die Anleitungen, Griff-Quiz und Stimmgerät per Mikrofon. Messinggelbe Fläche mit roten Klappen. Auch: Grifftabelle, Saxophonkurs, Tuner, Fingering Trainer.">
+<meta name="claude:search" content="Saxophon-Lern-App für absolute Anfänger auf Deutsch. Zehn kurze Lektionen vom Zusammenbau bis zum ersten Blues, mit gezeichnetem Saxophon, das die Griffe zeigt, Noten zum Mitspielen, Vorspielfunktion, Vorlesestimme für die Anleitungen, Griff-Quiz und Stimmgerät per Mikrofon. Messinggelbe Fläche, zwei gezeichnete Hände, deren Finger rot aufleuchten. Auch: Grifftabelle, Saxophonkurs, Tuner, Fingering Trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
-<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
 <meta name="apple-mobile-web-app-title" content="Saxophon">
 <meta name="theme-color" content="#f6b92c">
 <style>
@@ -34,30 +35,49 @@ button[aria-pressed=true],button[aria-current=true]{background:var(--brass);colo
 #stage header{display:flex;justify-content:space-between;align-items:center;gap:10px}
 h1{font-size:20px;margin:0}#inst{background:transparent;color:var(--on);border-color:currentColor;min-height:44px;font-size:16px}#inst option{color:#221a14;background:#fff}
 #pic{position:relative;flex:1;width:100%;max-width:430px;margin:0 auto}
-#pic svg{display:block;width:100%;height:min(50vh,430px);min-height:300px}
+#pic svg{display:block;width:100%;height:min(52vh,430px);min-height:310px}
 @media(min-width:700px){#pic{max-width:620px;min-height:0}#pic svg{position:absolute;inset:0;height:100%;min-height:0}}
-#big{position:absolute;right:0;top:2%;width:42%;text-align:center}@media(min-width:700px) and (orientation:portrait){#pic svg{top:250px;height:min(470px,100% - 260px)}#big{top:24px;left:0;width:100%}#pic #big b{font-size:150px}#pic #big span{font-size:18px;margin-top:8px}}
-#big b{display:block;font-size:clamp(58px,9vw + 24px,112px);line-height:1;font-weight:800}#big span{font-size:14px;line-height:1.25;display:block}
-#pic text{font:500 13px Gabarito,system-ui,sans-serif;fill:var(--on)}#pic text.on{font-weight:800}
-.key{fill:#fffaf0;stroke:#5b3a05;stroke-width:2.5;transition:fill .12s}.key.on{fill:#d42a16;stroke:#6d1006}
+#big{position:absolute;right:0;top:19%;width:39%;text-align:center}@media(min-width:700px) and (orientation:portrait){#pic svg{top:240px;height:min(480px,100% - 250px)}#big{top:24px;left:0;width:100%}#pic #big b{font-size:150px}#pic #big span{font-size:18px;margin-top:8px}}
+#big b{display:block;font-size:clamp(54px,3.5vw + 42px,86px);line-height:1;font-weight:800}#big span{font-size:14px;line-height:1.3;display:block;white-space:pre-line}
+#pic text{font:600 14.5px Gabarito,system-ui,sans-serif;fill:#3b2a1c}#pic .cap{font-size:17px;font-weight:700;fill:var(--on)}#pic .sm{font-size:14px;fill:var(--on)}#pic .sm.on{font-weight:800}
+.hand .ol{fill:#4a2f12;stroke:#4a2f12;stroke-width:4;stroke-linejoin:round}.sleeve{fill:#8f1f12}.skin{fill:#ffeed8}.fin rect{fill:#ffeed8;transition:fill .12s}.fin.on rect{fill:#d42a16}#pic .fin.on text{fill:#fff;font-weight:800}
+.key{fill:url(#pearl);stroke:#5b3a05;stroke-width:1.8}.key.on{fill:url(#hit);stroke:#5e0c03}
 </style>
 <section id="stage" aria-label="Griffbild">
 <header><h1>Saxophon lernen</h1><select id="inst" aria-label="Dein Instrument"><option value="9">Alt</option><option value="14">Tenor</option><option value="2">Sopran</option><option value="21">Bariton</option></select></header>
 <div id="pic">
-<svg viewBox="0 0 360 430" role="img" aria-labelledby="hint">
-<defs><linearGradient id="m"><stop offset="0" stop-color="#fbe08a"/><stop offset=".45" stop-color="#d9972a"/><stop offset="1" stop-color="#8f5a0c"/></linearGradient></defs>
-<path d="M176 78C176 32 142 22 92 42" fill="none" stroke="#8f5a0c" stroke-width="21"/><path d="M174 78C174 34 142 25 92 42" fill="none" stroke="#e0a53a" stroke-width="13"/>
-<path d="M104 28L52 50Q40 57 48 61L110 50Z" fill="#231c18"/><path d="M62 57L100 49" stroke="#ead9ae" stroke-width="4"/>
-<path d="M152 368A73 56 0 0 0 298 368L294 318H238V366A19 18 0 0 1 200 366Z" fill="url(#m)"/>
-<path d="M236 330C238 288 228 268 212 252H326C306 270 296 292 297 340Z" fill="url(#m)"/><ellipse cx="269" cy="252" rx="57" ry="13" fill="#6d4208" stroke="#fbe08a" stroke-width="4"/>
-<path d="M162 72H188L202 372Q176 392 148 372Z" fill="url(#m)"/><rect x="158" y="68" width="34" height="12" rx="4" fill="#7a4b08"/><path d="M150 372H201M237 332H297" stroke="#6d4208" stroke-width="6"/>
-<g id="keys"></g></svg>
+<svg viewBox="0 0 440 484" role="img" aria-labelledby="hint">
+<defs>
+<linearGradient id="tube"><stop offset="0" stop-color="#8a5509"/><stop offset=".14" stop-color="#d9962a"/><stop offset=".34" stop-color="#fff0b8"/><stop offset=".48" stop-color="#eeb84a"/><stop offset=".78" stop-color="#a5690f"/><stop offset=".93" stop-color="#6b4005"/><stop offset="1" stop-color="#b87d20"/></linearGradient>
+<linearGradient id="inn" x1="0" x2="1" y1="0" y2=".4"><stop offset="0" stop-color="#3a2002"/><stop offset=".6" stop-color="#8a5509"/><stop offset="1" stop-color="#dca03a"/></linearGradient>
+<radialGradient id="cup" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#e3a63a"/><stop offset="1" stop-color="#8d590c"/></radialGradient>
+<radialGradient id="pearl" cx=".35" cy=".28" r=".85"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f4efe6"/><stop offset="1" stop-color="#c9bfae"/></radialGradient>
+<radialGradient id="hit" cx=".35" cy=".28" r=".85"><stop offset="0" stop-color="#ff8a70"/><stop offset=".45" stop-color="#d92c17"/><stop offset="1" stop-color="#8f1507"/></radialGradient>
+<linearGradient id="ebo" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6a6462"/><stop offset=".3" stop-color="#2a2523"/><stop offset="1" stop-color="#0d0a09"/></linearGradient>
+</defs>
+<g fill="none"><path d="M232 76C231 34 262 24 306 38" stroke="#6b4005" stroke-width="24"/><path d="M232 76C231 34 262 24 306 38" stroke="#b87818" stroke-width="20"/><path d="M230 76C229 32 262 21 306 35" stroke="#e9b04a" stroke-width="12"/><path d="M227 74C227 29 262 18 304 32" stroke="#fff0b8" stroke-width="3.5" stroke-linecap="round"/></g>
+<g transform="rotate(17 306 38)"><rect x="300" y="29" width="16" height="18" rx="2" fill="#d8b382"/><path d="M312 25H344Q372 27 392 40Q394 44 388 46L344 51H312Z" fill="url(#ebo)"/><path d="M344 51L390 45L346 47Z" fill="#ecd9a6"/><rect x="322" y="23.5" width="16" height="29" rx="3" fill="url(#cup)" stroke="#6f4407"/><path d="M322 38H338" stroke="#6f4407" stroke-width="1.5"/></g>
+<g fill="none"><path d="M232 402V412A57 54 0 0 1 118 412V402" stroke="#5f3904" stroke-width="58"/><path d="M232 402V412A57 54 0 0 1 118 412V402" stroke="#a5690f" stroke-width="52"/><path d="M232 402V412A57 54 0 0 1 118 412V402" stroke="#d9962a" stroke-width="36" transform="translate(-4 -2)"/><path d="M232 402V412A57 54 0 0 1 118 412V402" stroke="#eeb84a" stroke-width="22" transform="translate(-7 -4)"/><path d="M232 402V412A57 54 0 0 1 118 412V402" stroke="#fff0b8" stroke-width="7" transform="translate(-10 -6)"/></g>
+<path d="M89 408C90 356 76 322 46 296H182C158 322 147 356 147 408Z" fill="url(#tube)"/>
+<path d="M104 398C104 356 92 326 74 306" fill="none" stroke="#fff6d2" stroke-width="3" opacity=".7" stroke-linecap="round"/>
+<path d="M112 380q10-22 2-40q18 8 8 26q14-4 12-18q8 22-10 30q-6 4-12 2z" fill="none" stroke="#7a4b08" stroke-width="1.6" opacity=".75"/>
+<ellipse cx="114" cy="294" rx="69" ry="15" fill="#6b4005"/><ellipse cx="114" cy="292" rx="69" ry="15" fill="url(#cup)"/><ellipse cx="114" cy="292.5" rx="61" ry="11" fill="url(#inn)"/>
+<path d="M216 74H248L261 408H203Z" fill="url(#tube)"/>
+<path d="M150 352H206" stroke="#6b4005" stroke-width="9"/><path d="M150 351H206" stroke="#e9b04a" stroke-width="5"/><circle cx="178" cy="352" r="11" fill="none" stroke="#6b4005" stroke-width="7"/><circle cx="178" cy="352" r="11" fill="none" stroke="#eeb84a" stroke-width="4"/>
+<g fill="url(#tube)" stroke="#6b4005" stroke-width="1"><rect x="211" y="68" width="42" height="13" rx="4"/><rect x="198" y="398" width="68" height="12" rx="4"/><rect x="85" y="398" width="66" height="12" rx="4"/></g>
+<path d="M253 96L262 390" stroke="#5f3904" stroke-width="5"/><path d="M252.5 96L261.5 390" stroke="#f0c469" stroke-width="2.5"/><path d="M214 100L207 250" stroke="#5f3904" stroke-width="4.5"/><path d="M213.5 100L206.5 250" stroke="#f0c469" stroke-width="2"/>
+<g fill="#c98a22" stroke="#5f3904" stroke-width="1"><circle cx="253" cy="112" r="4"/><circle cx="256" cy="216" r="4"/><circle cx="258" cy="276" r="4"/><circle cx="261" cy="378" r="4"/><circle cx="212" cy="116" r="3.5"/><circle cx="208" cy="218" r="3.5"/></g>
+<ellipse cx="233.5" cy="135" rx="18" ry="17" fill="#5a3504" opacity=".45"/><circle cx="232" cy="132" r="17" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/><ellipse cx="233.5" cy="169" rx="18" ry="17" fill="#5a3504" opacity=".45"/><circle cx="232" cy="166" r="17" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/><ellipse cx="233.5" cy="203" rx="18" ry="17" fill="#5a3504" opacity=".45"/><circle cx="232" cy="200" r="17" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/><ellipse cx="233.5" cy="295" rx="18" ry="17" fill="#5a3504" opacity=".45"/><circle cx="232" cy="292" r="17" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/><ellipse cx="233.5" cy="329" rx="18" ry="17" fill="#5a3504" opacity=".45"/><circle cx="232" cy="326" r="17" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/><ellipse cx="233.5" cy="363" rx="18" ry="17" fill="#5a3504" opacity=".45"/><circle cx="232" cy="360" r="17" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/><ellipse cx="233.5" cy="243" rx="14" ry="13" fill="#5a3504" opacity=".45"/><circle cx="232" cy="240" r="13" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/><ellipse cx="233.5" cy="265" rx="11" ry="10" fill="#5a3504" opacity=".45"/><circle cx="232" cy="262" r="10" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/><ellipse cx="233.5" cy="107" rx="10" ry="9" fill="#5a3504" opacity=".45"/><circle cx="232" cy="104" r="9" fill="url(#cup)" stroke="#6f4407" stroke-width="1.2"/>
+<path d="M196 234Q212 232 224 240M204 96Q216 94 226 102M264 394Q250 392 240 398M264 258Q250 256 240 261" fill="none" stroke="#7a4b08" stroke-width="5"/><path d="M196 233Q212 231 224 239M204 95Q216 93 226 101M264 393Q250 391 240 397M264 257Q250 255 240 260" fill="none" stroke="#f0c469" stroke-width="2.5"/>
+<g class="hand"><g class="ol"><rect x="-12" y="128" width="34" height="96" rx="8"/><path d="M18 134Q18 104 46 92Q66 82 84 84V248Q50 252 34 236Q18 222 18 206Z"/><rect x="52" y="82" width="138" height="28" rx="14"/><rect x="52" y="118" width="159" height="28" rx="14"/><rect x="52" y="152" width="159" height="28" rx="14"/><rect x="52" y="186" width="159" height="28" rx="14"/><rect x="52" y="220" width="132" height="28" rx="14"/></g><g class="sleeve"><rect x="-12" y="128" width="34" height="96" rx="8"/></g><g class="skin"><path d="M18 134Q18 104 46 92Q66 82 84 84V248Q50 252 34 236Q18 222 18 206Z"/></g><g class="fin" data-f="o"><rect x="52" y="82" width="138" height="28" rx="14"/><text x="125" y="101" text-anchor="middle">Daumen</text></g><g class="fin" data-f="1"><rect x="52" y="118" width="159" height="28" rx="14"/><text x="135.5" y="137" text-anchor="middle">Zeigefinger</text></g><g class="fin" data-f="2"><rect x="52" y="152" width="159" height="28" rx="14"/><text x="135.5" y="171" text-anchor="middle">Mittelfinger</text></g><g class="fin" data-f="3"><rect x="52" y="186" width="159" height="28" rx="14"/><text x="135.5" y="205" text-anchor="middle">Ringfinger</text></g><g class="fin" data-f="g"><rect x="52" y="220" width="132" height="28" rx="14"/><text x="122" y="239" text-anchor="middle">Kl. Finger</text></g></g><g class="hand"><g class="ol"><rect x="418" y="292" width="34" height="96" rx="8"/><path d="M422 296Q422 262 396 250Q378 242 358 244V408Q392 412 406 396Q422 382 422 366Z"/><rect x="322" y="243" width="70" height="26" rx="13"/><rect x="254" y="278" width="134" height="28" rx="14"/><rect x="254" y="312" width="134" height="28" rx="14"/><rect x="254" y="346" width="134" height="28" rx="14"/><rect x="284" y="380" width="104" height="28" rx="14"/></g><g class="sleeve"><rect x="418" y="292" width="34" height="96" rx="8"/></g><g class="skin"><path d="M422 296Q422 262 396 250Q378 242 358 244V408Q392 412 406 396Q422 382 422 366Z"/><rect x="322" y="243" width="70" height="26" rx="13"/></g><g class="fin" data-f="4b"><rect x="254" y="278" width="134" height="28" rx="14"/><text x="319" y="297" text-anchor="middle">Zeigefinger</text></g><g class="fin" data-f="5"><rect x="254" y="312" width="134" height="28" rx="14"/><text x="319" y="331" text-anchor="middle">Mittelfinger</text></g><g class="fin" data-f="6"><rect x="254" y="346" width="134" height="28" rx="14"/><text x="319" y="365" text-anchor="middle">Ringfinger</text></g><g class="fin" data-f="c"><rect x="284" y="380" width="104" height="28" rx="14"/><text x="334" y="399" text-anchor="middle">Kl. Finger</text></g></g>
+<g id="keys"></g>
+<text class="cap" x="6" y="76">Linke Hand</text><text class="cap" x="434" y="436" text-anchor="end">Rechte Hand</text><text class="sm" x="282" y="238" data-k="b">Seitenklappe B</text></svg>
 <div id="big" aria-live="off"><b id="nm">H</b><span id="hint"></span></div>
 </div>
 </section>
 <style>
 #panel{padding:20px max(16px,3vw) 32px}
-#steps{display:flex;gap:4px;margin-bottom:18px;padding:3px}#steps button{flex:1 0 34px;padding:0;min-height:44px}#steps .ok{border-color:var(--red);color:var(--red)}
+#steps{display:flex;gap:4px;margin-bottom:18px;padding:3px 0}#steps button{flex:1 0 30px;padding:0;min-height:44px}#steps .ok{border-color:var(--red);color:var(--red)}
 ol{padding:0;margin:0 0 16px;list-style:none;counter-reset:a}ol li{counter-increment:a;padding:9px 8px 9px 40px;position:relative;border-bottom:1px solid var(--line);max-width:64ch}ol li::before{content:counter(a);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:var(--brass);color:var(--on);text-align:center;font-weight:700}
 #staff{background:var(--tint);border-radius:14px;margin:12px 0;position:relative}#staff svg{display:block}
 #staff text{fill:var(--ink);font:500 14px Gabarito,system-ui,sans-serif}#staff .n{fill:var(--ink);stroke:var(--ink);cursor:pointer}#staff .n.cur{fill:var(--red);stroke:var(--red)}#staff .n.cur text{fill:var(--red);font-weight:800}#staff .n.done{opacity:.4}
@@ -68,33 +88,35 @@ input[type=range]{flex:1;accent-color:var(--red);height:44px}
 .meter{height:64px;border-radius:14px;background:linear-gradient(90deg,var(--tint) 0 40%,var(--brass) 40% 60%,var(--tint) 60%);position:relative;margin:12px 0 4px}.meter i{position:absolute;top:-4px;bottom:-4px;width:6px;margin-left:-3px;left:50%;border-radius:3px;background:var(--red);transition:left .1s}
 .ends{display:flex;justify-content:space-between;font-size:14px;color:var(--soft)}#sec{font-size:56px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
 nav{position:fixed;z-index:5;inset:auto 0 0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));gap:4px}nav button{border-color:transparent;padding:4px}
-@media(max-width:699px){body[data-tab=spielen] #pic svg{height:34vh;min-height:225px}body[data-tab=spielen] #big b{font-size:52px}body[data-tab=spielen] #stage{padding-block:4px}body[data-tab=spielen] #panel{padding-top:8px}body[data-tab=spielen] #staff{margin:6px 0}#msg{margin:6px 0 4px}#stepctl{flex-wrap:nowrap}#stepctl button{flex:1 1 auto;padding:6px;font-size:15px}}
+@media(max-width:699px){body[data-tab=spielen] #pic svg{height:34vh;min-height:225px}body[data-tab=spielen] #big b{font-size:46px}body[data-tab=spielen] #stage{padding-block:4px}body[data-tab=spielen] #panel{padding-top:8px}body[data-tab=spielen] #staff{margin:6px 0}#msg{margin:6px 0 4px}body[data-tab=spielen] #big{top:15%}#stepctl{flex-wrap:nowrap}#stepctl button{flex:1 1 auto;padding:6px;font-size:15px}}
 @media(max-width:699px){.vtext{display:none}}
 @media(min-width:700px) and (min-height:600px){#panel{padding-top:16px}#steps button{min-height:50px}ol li{padding:12px 8px 12px 48px}ol li::before{top:11px;width:32px;height:32px;line-height:32px;left:4px}#staff{max-height:calc(100dvh - 440px);min-height:150px;overflow:auto}nav button{font-size:19px;min-height:60px}#sec{font-size:84px}.meter{height:88px}#grid,#opts{gap:10px}#grid{grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}#grid button{min-height:68px}}
-@media(min-width:700px) and (max-height:599px){#staff{max-height:154px;overflow:auto}#panel{padding-top:8px}#big b{font-size:52px}}
+@media(min-width:700px) and (max-height:599px){#staff{max-height:154px;overflow:auto}#panel{padding-top:8px}#pic #big{top:8%;width:34%}#pic #big b{font-size:52px}#pic svg{width:66%}}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.head h2{margin:0}.head #song{flex:1;margin:0}.vb,.ear{display:inline-flex;align-items:center;gap:8px}.vb{flex:none;border-color:var(--red);border-radius:99px;padding:4px 16px 4px 5px;font-weight:700}.vb svg{box-sizing:content-box;width:22px;height:22px;padding:7px;border-radius:50%;background:var(--red);fill:var(--onred)}.ear svg{width:17px;height:17px;fill:currentColor;flex:none}
+@media(min-width:700px) and (max-width:900px){#stepctl{flex-wrap:nowrap}#stepctl button{flex:1 1 auto;padding:6px;font-size:16px}}
 .reader{display:flex;gap:8px;align-items:center;margin:0 0 12px;padding:8px 0;background:var(--bg)}.reader.live{position:sticky;top:0;z-index:3}.reader button{display:flex;align-items:center;gap:8px}.reader svg{width:18px;height:18px;fill:currentColor;flex:none}.reader select{margin-left:auto}
 #lesson li,#lesson .tip{cursor:pointer;border-radius:10px}.say{background:var(--tint)}#lesson li.say::before{background:var(--red);color:var(--onred)}.tip{padding:8px}
 </style>
 <div id="panel">
 <section id="p-lernen"><div id="steps" class="scroll" role="group" aria-label="Lektionen"></div><div id="lesson"></div></section>
 <section id="p-spielen" hidden>
-<select id="song" aria-label="Stück"></select>
+<div class="head"><select id="song" aria-label="Stück"></select><span class="vs" data-v="spielen"></span></div><div class="reader" data-v="spielen" hidden></div>
 <div id="staff" class="scroll"></div>
 <div class="modes"><button id="m-vor" type="button">Anhören</button><button id="m-ton" type="button">Ton für Ton</button><button id="m-mit" type="button">Mitspielen</button></div>
 <p id="msg" role="status"></p>
-<div class="row" id="stepctl" hidden><button id="next" class="go" type="button">Nächster Ton</button><button id="hear" type="button">Ton hören</button><button class="mic" type="button">Mikrofon an</button></div>
+<div class="row" id="stepctl" hidden><button id="next" class="go" type="button">Nächster Ton</button><button id="hear" class="ear" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l11-2v13a3.2 2.6 0 1 1-2-2.4V5.5L9 6.8V16a3.2 2.6 0 1 1-2-2.4z"/></svg>Ton hören</button><button class="mic" type="button">Mikrofon an</button></div>
 <div class="row"><label for="tempo">Tempo <b id="bpm">60</b></label><input id="tempo" type="range" min="40" max="132" step="4" value="60"></div>
-<div class="reader" data-v="spielen"></div><p class="note" data-say="spielen">Reihenfolge, die am besten funktioniert: erst anhören, dann Ton für Ton greifen, dann langsam mitspielen. Beim Mitspielen zählt das Metronom einen Takt vor.</p>
+<p class="note" data-say="spielen">Reihenfolge, die am besten funktioniert: erst anhören, dann Ton für Ton greifen, dann langsam mitspielen. Beim Mitspielen zählt das Metronom einen Takt vor.</p>
 </section>
 <section id="p-griffe" hidden>
-<h2>Alle Griffe</h2><div class="reader" data-v="griffe"></div><p class="note" data-say="griffe">Tippe auf einen Ton, um Griff und Klang zu bekommen.</p><div id="grid"></div>
+<div class="head"><h2>Alle Griffe</h2><span class="vs" data-v="griffe"></span></div><div class="reader" data-v="griffe" hidden></div><p class="note" data-say="griffe">Tippe auf einen Ton, um Griff und Klang zu bekommen.</p><div id="grid"></div>
 <h3>Griff-Quiz</h3><p id="qmsg" role="status">Das Saxophon oben zeigt einen Griff, du nennst den Ton.</p><div id="opts" hidden></div><button id="quiz" class="go" type="button">Quiz starten</button>
 </section>
 <section id="p-ton" hidden>
-<h2>Ton halten und stimmen</h2><div class="reader" data-v="ton"></div><p data-say="ton">Spiele den Ton, der beim Saxophon steht, lang und gleichmäßig. Jeden Tag fünf Minuten lange Töne bringen dir mehr als alles andere.</p>
+<div class="head"><h2>Ton halten und stimmen</h2><span class="vs" data-v="ton"></span></div><div class="reader" data-v="ton" hidden></div><p data-say="ton">Spiele den Ton, der beim Saxophon steht, lang und gleichmäßig. Jeden Tag fünf Minuten lange Töne bringen dir mehr als alles andere.</p>
 <div class="meter"><i id="needle"></i></div><div class="ends"><span>zu tief</span><b id="heard">Mikrofon ist aus</b><span>zu hoch</span></div>
 <div id="sec">0,0 s</div><p class="note">Bestzeit: <b id="best">0,0 s</b></p>
-<div class="row"><button class="mic go" type="button">Mikrofon an</button><button id="watch" type="button">Von Hand stoppen</button><button id="ref" type="button">Ton hören</button></div>
+<div class="row"><button class="mic go" type="button">Mikrofon an</button><button id="watch" type="button">Von Hand stoppen</button><button id="ref" class="ear" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l11-2v13a3.2 2.6 0 1 1-2-2.4V5.5L9 6.8V16a3.2 2.6 0 1 1-2-2.4z"/></svg>Ton hören</button></div>
 <h3>Welcher Ton?</h3><div id="pick" class="row"></div>
 </section>
 <p id="micmsg" class="note" role="status" style="margin-top:14px"></p>
@@ -104,8 +126,9 @@ nav{position:fixed;z-index:5;inset:auto 0 0;display:grid;grid-template-columns:r
 <script>
 {
 const $=i=>document.getElementById(i);
-let S={tab:'lernen',les:0,done:[],inst:'9',song:'halten',bpm:60,best:0,voice:'frau'};
+let S={tab:'lernen',les:0,done:[],inst:'9',song:'entchen',bpm:60,best:0,voice:'frau'};
 try{S={...S,...JSON.parse(localStorage.getItem('sax-lernen')||'{}')}}catch(e){}
+if(!S.v2){S.done=S.done.map(i=>i>5?i+1:i);if(S.les>5)S.les++;S.v2=1}
 const save=()=>{try{localStorage.setItem('sax-lernen',JSON.stringify(S))}catch(e){}};
 
 // Geschriebene Töne: id -> [Name, MIDI (geschrieben), Notenstufe ab C4, Klappen, Vorzeichen]
@@ -116,16 +139,15 @@ const CN=['C','Cis','D','Es','E','F','Fis','G','As','A','B','H'];
 const conc=k=>N[k][1]-(+S.inst);
 const freq=m=>440*2**((m-69)/12);
 
-// Klappen: id, x, y, rx, ry, Beschriftung, Textposition
-const K=[['o',139,88,11,8,'Daumen',122],['1',176,122,13,13,'Zeigefinger',146],['2',177,154,13,13,'Mittelfinger',146],['3',177,186,13,13,'Ringfinger',146],['g',141,214,13,8,'Kl. Finger: Gis',122],['b',209,218,8,14,'Seitenklappe B',222],['4',178,256,13,13,'Zeigefinger',144],['5',178,288,13,13,'Mittelfinger',144],['6',178,320,13,13,'Ringfinger',144],['c',139,350,13,8,'Kl. Finger: C',120]];
-$('keys').innerHTML=K.map(([i,x,y,a,b,t,tx])=>`<ellipse class="key" data-k="${i}" cx="${x}" cy="${y}" rx="${a}" ry="${b}"/><text data-k="${i}" x="${tx}" y="${y+4}" text-anchor="${i=='b'?'start':'end'}">${t}</text>`).join('')+
-'<text transform="translate(16 200) rotate(-90)">Linke Hand</text><text transform="translate(16 336) rotate(-90)">Rechte Hand</text><path d="M24 80V222M24 246V358" stroke="currentColor" stroke-width="2"/>';
+// Klappen: id, x, y, rx, ry
+const K=[['o',201,96,10,8],['1',232,132,11.5,11.5],['2',232,166,11.5,11.5],['3',232,200,11.5,11.5],['g',196,234,11,8],['b',267,258,8,13],['4',232,292,11.5,11.5],['5',232,326,11.5,11.5],['6',232,360,11.5,11.5],['c',270,394,11,8]];
+$('keys').innerHTML=K.map(([i,x,y,a,b])=>`<ellipse class="key" data-k="${i}" cx="${x}" cy="${y}" rx="${a}" ry="${b}"/>`).join('');
 let shown='B4';
 function show(k,hide){shown=k;const f=N[k][3];
- document.querySelectorAll('#keys [data-k]').forEach(e=>e.classList.toggle('on',f.includes(e.dataset.k)));
+ document.querySelectorAll('#pic [data-k]').forEach(e=>e.classList.toggle('on',f.includes(e.dataset.k)));document.querySelectorAll('#pic [data-f]').forEach(e=>e.classList.toggle('on',[...e.dataset.f].some(c=>f.includes(c))));
  $('nm').textContent=hide?'?':N[k][0];
  const l=[...f].filter(c=>'123'.includes(c)).length,r=[...f].filter(c=>'456'.includes(c)).length;
- $('hint').textContent=hide?'Welcher Ton ist das?':(N[k][5]?(N[k][5]=='hoch'?'hohe Lage. ':'tiefe Lage. '):'')+(l+r?'Drücke die roten Klappen':'Alle Finger offen')+`. Am Klavier: ${CN[(conc(k)%12+12)%12]}.`;
+ $('hint').textContent=hide?'Welcher Ton ist das?':(N[k][5]?(N[k][5]=='hoch'?'Hohe Lage\n':'Tiefe Lage\n'):'')+(l+r?'Rote Finger drücken':'Alle Finger offen')+`\nKlavier: ${CN[(conc(k)%12+12)%12]}`;
  if($('p-ton')&&!$('p-ton').hidden)marks()}
 
 // Klang
@@ -147,7 +169,10 @@ function hush(){live.forEach(o=>{try{o.stop()}catch(e){}});live=[]}
 // Stücke
 const q=s=>s.split(/[\s|]+/).filter(Boolean).map(x=>{const[a,b]=x.split(':');return[a,+(b||1)]});
 const jb='B4 B4 B4:2|B4 B4 B4:2|B4 D5 G4:1.5 A4:.5|B4:4|C5 C5 C5:1.5 C5:.5|C5 B4 B4 B4:.5 B4:.5|',tw='G4 G4 D5 D5|E5 E5 D5:2|C5 C5 B4 B4|A4 A4 G4:2|';
-const T={halten:['Übung: lange Töne auf H','B4:4 R:4 B4:4 R:4 B4:4'],treppe:['Übung: H, A, G','B4:2 A4:2|G4:4|G4:2 A4:2|B4:4|B4 A4 G4 A4|B4:4'],
+const T={entchen:['Alle meine Entchen','D4 E4 Fs4 G4|A4:2 A4:2|B4 B4 B4 B4|A4:4|B4 B4 B4 B4|A4:4|G4 G4 G4 G4|Fs4:2 Fs4:2|E4 E4 E4 E4|D4:4'],
+haenschen:['Hänschen klein','A4 Fs4 Fs4:2|G4 E4 E4:2|D4 E4 Fs4 G4|A4 A4 A4:2|A4 Fs4 Fs4:2|G4 E4 E4:2|D4 Fs4 A4 A4|D4:4|E4 E4 E4 E4|E4 Fs4 G4:2|Fs4 Fs4 Fs4 Fs4|Fs4 G4 A4:2|A4 Fs4 Fs4:2|G4 E4 E4:2|D4 Fs4 A4 A4|D4:4'],
+summ:['Summ, summ, summ','A4:2 G4:2|Fs4:4|E4 Fs4 G4 E4|D4:4|Fs4 G4 A4 Fs4|E4 Fs4 G4 E4|Fs4 G4 A4 Fs4|E4 Fs4 G4 E4|A4:2 G4:2|Fs4:4|E4 Fs4 G4 E4|D4:4'],
+halten:['Übung: lange Töne auf H','B4:4 R:4 B4:4 R:4 B4:4'],treppe:['Übung: H, A, G','B4:2 A4:2|G4:4|G4:2 A4:2|B4:4|B4 A4 G4 A4|B4:4'],
 semmel:['Heiße Semmeln (Hot Cross Buns)','B4 A4 G4:2|B4 A4 G4:2|G4:.5 G4:.5 G4:.5 G4:.5 A4:.5 A4:.5 A4:.5 A4:.5|B4 A4 G4:2'],
 lamm:['Mary had a little lamb','B4 A4 G4 A4|B4 B4 B4:2|A4 A4 A4:2|B4 B4 B4:2|B4 A4 G4 A4|B4 B4 B4 B4|A4 A4 B4 A4|G4:4'],
 claire:['Au clair de la lune','G4 G4 G4 A4|B4:2 A4:2|G4 B4 A4 A4|G4:4|G4 G4 G4 A4|B4:2 A4:2|G4 B4 A4 A4|G4:4'],
@@ -170,23 +195,26 @@ const L=[
 {t:'Drei Töne: H, A, G',k:['B4','A4','G4'],u:['treppe','semmel','lamm','claire'],s:['H: Zeigefinger. A: Mittelfinger dazu. G: Ringfinger dazu. Die kleine Klappe zwischen Zeige- und Mittelfinger lässt du aus.','Die Finger bleiben immer dicht über ihren Klappen.','Die Luft läuft weiter, während die Finger wechseln.'],p:'Mit diesen drei Tönen spielst du schon drei echte Lieder.'},
 {t:'Das C kommt dazu',k:['C5'],u:['vier'],s:['C greifst du nur mit dem linken Mittelfinger.','Schwierig ist der Wechsel von H nach C: Zeigefinger hoch und Mittelfinger runter im selben Moment.','Wechsle zehnmal ganz langsam H–C–H, bevor du die Übung spielst.'],p:'Hörst du dazwischen einen kurzen Zwischenton, dann werde langsamer.'},
 {t:'Rechte Hand: F, E, D',k:['F4','E4','D4'],u:['runter','mac'],s:['Alle drei Finger der linken Hand bleiben liegen.','F: rechter Zeigefinger dazu. E: Mittelfinger dazu. D: Ringfinger dazu.','Tiefe Töne brauchen einen lockeren Kiefer und warme, langsame Luft.','Klingt der Ton nicht, ist fast immer eine Klappe nicht ganz geschlossen. Prüfe zuerst den linken Ringfinger.'],p:'Springt der Ton nach oben? Denke „oh“ statt „ü“ und beiße weniger.'},
+{t:'Fis und deine ersten Lieder',k:['Fs4'],u:['entchen','haenschen','summ','london'],s:['Fis: Die linke Hand bleibt komplett liegen. Rechts drückt nur der Mittelfinger, der Zeigefinger bleibt oben.','Wechsle zehnmal langsam zwischen G und Fis, danach zwischen Fis und E.','Höre dir das Lied zuerst an und summe mit.','Spiele es dann Ton für Ton. Erst wenn alle Griffe sitzen, spielst du mit dem Metronom.'],p:'Alle Lieder in dieser Lektion kommen ohne Oktavklappe aus.'},
 {t:'Die Oktavklappe',k:['D5','E5','G5'],u:['okt','freude','stern','jakob','jingle'],s:['Der Griff bleibt gleich, nur der linke Daumen drückt zusätzlich die Oktavklappe.','Den Daumen abrollen, nicht abheben.','Mund und Luftdruck bleiben, wie sie sind. Nicht fester zubeißen.','Der Wechsel C nach D ist der größte Sprung: fast alle Finger gehen gleichzeitig runter.'],p:'Jetzt sind viele bekannte Melodien möglich.'},
-{t:'Fis und deine erste Tonleiter',k:['Fs4','Fs5'],u:['gdur','london'],s:['Fis: linke Hand komplett, rechts nur der Mittelfinger.','Die G-Dur-Tonleiter geht von G bis zum nächsten G und benutzt Fis statt F.','Spiele sie täglich einmal hoch und runter, langsam und gleichmäßig.'],p:'Erst wenn alles sauber klingt, das Tempo um vier Schläge erhöhen.'},
+{t:'Deine erste Tonleiter',k:['G4','Fs5','G5'],u:['gdur'],s:['Die G-Dur-Tonleiter geht von G bis zum nächsten G und benutzt Fis statt F.','Das hohe Fis greifst du wie das tiefe, nur mit gedrückter Oktavklappe.','Spiele sie täglich einmal hoch und runter, langsam und gleichmäßig.'],p:'Erst wenn alles sauber klingt, das Tempo um vier Schläge erhöhen.'},
 {t:'B und dein erster Blues',k:['Bb4'],u:['blues'],s:['B: greife A und drücke zusätzlich die Seitenklappe mit der rechten Hand.','Die Klappe liegt an der Innenseite des rechten Zeigefingers. Das Handgelenk bleibt ruhig.','Spiele den Blues mit weichem Ansatz und lass die langen Töne ausklingen.','Erfinde danach eigene Phrasen aus G, B, C, D und F. Darin klingt fast alles gut.'],p:'Geschafft. Ab hier lohnt sich eine Lehrkraft für Haltung und Klang, schon ein paar Stunden bringen viel.'}];
 
 function lessons(){const l=L[S.les];
  $('steps').innerHTML=L.map((x,i)=>`<button type="button" data-l="${i}" aria-label="Lektion ${i+1}: ${x.t}${S.done.includes(i)?', geschafft':''}" aria-current="${i==S.les}" class="${S.done.includes(i)?'ok':''}">${S.done.includes(i)?'✓':i+1}</button>`).join('');
- vstop();$('lesson').innerHTML=`<h2 data-s="0">${l.t}</h2><div class="reader" data-v="${S.les+1}"></div>${l.u?`<div class="row" style="margin-bottom:10px">${l.k.map(k=>`<button type="button" data-n="${k}">${full(k)} hören</button>`).join('')}</div>`:''}<ol>${l.s.map((x,i)=>`<li data-s="${i+1}">${x}</li>`).join('')}</ol><p class="note tip" data-s="${l.s.length+1}">${l.p}</p>${l.u?`<h3>Jetzt spielen</h3><div class="row">${l.u.map(u=>`<button type="button" data-u="${u}">${T[u][0].replace('Übung: ','')}</button>`).join('')}</div>`:''}<p style="margin-top:20px"><button type="button" class="go" id="fin">${S.les<L.length-1?'Kann ich, weiter':'Kurs abschließen'}</button></p>`;
+ vstop();$('lesson').innerHTML=`<div class="head"><h2 data-s="0">${l.t}</h2>${vb(S.les+1)}</div><div class="reader" data-v="${S.les+1}" hidden></div>${l.u?`<div class="row" style="margin-bottom:10px">${l.k.map(k=>`<button type="button" class="ear" data-n="${k}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l11-2v13a3.2 2.6 0 1 1-2-2.4V5.5L9 6.8V16a3.2 2.6 0 1 1-2-2.4z"/></svg>${full(k)} hören</button>`).join('')}</div>`:''}<ol>${l.s.map((x,i)=>`<li data-s="${i+1}">${x}</li>`).join('')}</ol><p class="note tip" data-s="${l.s.length+1}">${l.p}</p>${l.u?`<h3>Jetzt spielen</h3><div class="row">${l.u.map(u=>`<button type="button" data-u="${u}">${T[u][0].replace('Übung: ','')}</button>`).join('')}</div>`:''}<p style="margin-top:20px"><button type="button" class="go" id="fin">${S.les<L.length-1?'Kann ich, weiter':'Kurs abschließen'}</button></p>`;
  show(l.k[0]);vdraw()}
 $('steps').onclick=e=>{const b=e.target.closest('[data-l]');if(b){S.les=+b.dataset.l;save();lessons()}};
-$('lesson').onclick=e=>{if(e.target.closest('.reader'))return;const b=e.target.closest('button');if(!b){const p=e.target.closest('li,.tip');if(p)vplay(String(S.les+1),+p.dataset.s);return}if(b.dataset.n){show(b.dataset.n);hear(b.dataset.n)}else if(b.dataset.u){S.song=b.dataset.u;tab('spielen')}else{if(!S.done.includes(S.les))S.done.push(S.les);const last=S.les==L.length-1;if(!last)S.les++;save();lessons();scrollTo({top:0});if(last)b.isConnected||($('fin').textContent='Kurs abgeschlossen')}};
+$('lesson').onclick=e=>{if(e.target.closest('.reader,.vb'))return;const b=e.target.closest('button');if(!b){const p=e.target.closest('li,.tip');if(p)vplay(String(S.les+1),+p.dataset.s);return}if(b.dataset.n){show(b.dataset.n);hear(b.dataset.n)}else if(b.dataset.u){S.song=b.dataset.u;tab('spielen')}else{if(!S.done.includes(S.les))S.done.push(S.les);const last=S.les==L.length-1;if(!last)S.les++;save();lessons();scrollTo({top:0});if(last)b.isConnected||($('fin').textContent='Kurs abgeschlossen')}};
 
 // Vorlesen
-const CUES={"frau":{"1":[0.15,2.88,10.48,19.15,25.65,32.87,41.92,50.04],"2":[0.15,2.79,7.94,14.46,20.13,24.02,30.09,36.0],"3":[0.15,3.37,9.13,19.09,25.4,30.75],"4":[0.15,3.41,17.39,20.72,24.22],"5":[0.15,2.85,6.27,14.46,20.67],"6":[0.15,4.1,7.41,16.87,21.83,29.73],"7":[0.15,2.91,8.87,11.85,16.88,23.8],"8":[0.15,3.75,10.12,16.26,21.35],"9":[0.15,3.82,10.37,16.66,22.08,28.91],"spielen":[0.15],"griffe":[0.15],"ton":[0.15]},"mann":{"1":[0.15,2.46,9.45,17.67,23.54,30.36,38.22,45.65],"2":[0.15,2.46,7.2,13.14,18.19,21.67,27.0,32.39],"3":[0.15,2.84,8.11,17.22,23.0,27.9],"4":[0.15,3.14,16.01,18.96,22.29],"5":[0.15,2.58,5.79,13.17,18.92],"6":[0.15,3.62,6.54,15.18,19.62,26.85],"7":[0.15,2.49,7.88,10.63,15.25,21.44],"8":[0.15,3.39,8.96,14.6,19.29],"9":[0.15,3.23,9.3,15.18,19.99,26.15],"spielen":[0.15],"griffe":[0.15],"ton":[0.15]}};
+const CUES={"frau":{"1":[0.15,2.88,10.48,19.15,25.65,32.87,41.92,50.04],"2":[0.15,2.79,7.94,14.46,20.13,24.02,30.09,36.0],"3":[0.15,3.37,9.13,19.09,25.4,30.75],"4":[0.15,3.41,17.39,20.72,24.22],"5":[0.15,2.85,6.27,14.46,20.67],"6":[0.15,4.1,7.41,16.87,21.83,29.73],"7":[0.15,3.8,12.38,18.16,21.38,28.01],"8":[0.15,2.92,9.06,11.93,17.09,23.82],"9":[0.15,3.13,9.37,14.46,19.48],"spielen":[0.15],"griffe":[0.15],"ton":[0.15],"10":[0.15,3.67,10.3,16.62,22.01,28.88]},"mann":{"1":[0.15,2.46,9.45,17.67,23.54,30.36,38.22,45.65],"2":[0.15,2.46,7.2,13.14,18.19,21.67,27.0,32.39],"3":[0.15,2.84,8.11,17.22,23.0,27.9],"4":[0.15,3.14,16.01,18.96,22.29],"5":[0.15,2.58,5.79,13.17,18.92],"6":[0.15,3.62,6.54,15.18,19.62,26.85],"7":[0.15,3.44,11.07,16.39,19.5,25.55],"8":[0.15,2.42,7.92,10.39,15.04,21.11],"9":[0.15,2.75,8.26,12.78,17.37],"spielen":[0.15],"griffe":[0.15],"ton":[0.15],"10":[0.15,3.25,9.27,15.19,20.02,26.17]}};
 const au=new Audio();au.preload='none';let vk='',vs=-1,wantT=null;
+const SP='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5h4L13 3.5v17l-6-5H3zM15.5 8a5.5 5.5 0 0 1 0 8l1.3 1.5a7.5 7.5 0 0 0 0-11zM18 5a9.8 9.8 0 0 1 0 14l1.4 1.5a11.9 11.9 0 0 0 0-17z"/></svg>',vb=k=>`<button type="button" class="vb" data-v="${k}">${SP}Vorlesen</button>`;
 const I={play:'<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z"/></svg>',pause:'<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 2h5v16H3zM12 2h5v16h-5z"/></svg>',stop:'<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h14v14H3z"/></svg>'};
-function vdraw(){document.querySelectorAll('.reader').forEach(d=>{const on=d.dataset.v==vk;d.classList.toggle('live',on);
- d.innerHTML=(on?`<button type="button" data-a="toggle">${au.paused?I.play+'Weiter':I.pause+'Pause'}</button><button type="button" data-a="stop">${I.stop}Abbrechen</button>`:`<button type="button" data-a="start">${I.play}Vorlesen</button>`)+`<select aria-label="Stimme"><option value="frau">Frau</option><option value="mann">Mann</option></select>`;d.querySelector('select').value=S.voice})}
+function vdraw(){document.querySelectorAll('.vb').forEach(b=>b.hidden=b.dataset.v==vk);document.querySelectorAll('.reader').forEach(d=>{const on=d.dataset.v==vk;d.hidden=!on;d.classList.toggle('live',on);
+ d.innerHTML=on?`<button type="button" data-a="toggle">${au.paused?I.play+'Weiter':I.pause+'Pause'}</button><button type="button" data-a="stop">${I.stop}Abbrechen</button><select aria-label="Stimme"><option value="frau">Frau</option><option value="mann">Mann</option></select>`:'';if(on)d.querySelector('select').value=S.voice})}
+document.querySelectorAll('.vs').forEach(e=>e.outerHTML=vb(e.dataset.v));
 function vmark(i){if(i==vs)return;vs=i;document.querySelectorAll('.say').forEach(e=>e.classList.remove('say'));if(i<0)return;
  const e=/\d/.test(vk)?document.querySelector(`#lesson [data-s="${i}"]`):document.querySelector(`[data-say="${vk}"]`);if(e){if(i||!/\d/.test(vk))e.classList.add('say');const b=e.getBoundingClientRect();if(i&&(b.top<80||b.bottom>innerHeight-90))e.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
 function vplay(k,i=0){if(mode)stop();hush();if(mic)micOff();try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
@@ -197,15 +225,16 @@ function vstop(){au.pause();vk='';vmark(-1);vdraw()}
 au.onloadedmetadata=()=>{if(wantT!=null){au.currentTime=wantT;wantT=null}};
 au.onplay=au.onpause=()=>{if(!au.ended)vdraw()};au.onended=vstop;
 au.ontimeupdate=()=>{if(!vk||wantT!=null)return;const c=CUES[S.voice][vk];let i=c.length-1;while(i>0&&c[i]>au.currentTime+.1)i--;vmark(i)};
-document.addEventListener('click',e=>{const b=e.target.closest('.reader button');if(!b)return;const a=b.dataset.a,k=b.closest('.reader').dataset.v;if(a=='start')vplay(k);else if(a=='stop')vstop();else if(au.paused){if(mode)stop();hush();au.play().catch(()=>{})}else au.pause();const n=document.querySelector(`.reader[data-v="${k}"] button`);n&&n.focus({preventScroll:true})});
-document.addEventListener('change',e=>{if(!e.target.closest('.reader'))return;const k=vk,i=Math.max(0,vs),p=au.paused;S.voice=e.target.value;save();if(k&&!p)vplay(k,i);else vstop()});
+document.addEventListener('click',e=>{const v=e.target.closest('.vb'),b=e.target.closest('.reader button');if(!v&&!b)return;const k=v?v.dataset.v:b.closest('.reader').dataset.v,a=v?'start':b.dataset.a;if(a=='start')vplay(k);else if(a=='stop')vstop();else if(au.paused){if(mode)stop();hush();au.play().catch(()=>{})}else au.pause();const n=document.querySelector(vk?`.reader[data-v="${k}"] button`:`.vb[data-v="${k}"]`);n&&n.focus({preventScroll:true})});
+document.addEventListener('change',e=>{if(!e.target.closest('.reader'))return;const k=vk,i=Math.max(0,vs),p=au.paused;S.voice=e.target.value;save();if(k&&!p)vplay(k,i);else if(k)vdraw()});
 
 // Notenbild
 let notes=[],starts=[],cur=0,mode='',raf=0,t0=0;
-$('song').innerHTML=Object.entries(T).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
+const GR=[['Leichte Kinderlieder',['entchen','haenschen','summ']],['Nur drei Töne',['treppe','semmel','lamm','claire']],['Mehr Lieder',['mac','london','jakob','freude','stern','jingle','blues']],['Übungen',['halten','vier','runter','okt','gdur']]];
+$('song').innerHTML=GR.map(([g,a])=>`<optgroup label="${g}">${a.map(k=>`<option value="${k}">${T[k][0]}</option>`).join('')}</optgroup>`).join('');
 let BW=58,X0=64,per=99,RH=134;const yy=s=>84-(s-2)*5,rowOf=i=>Math.floor(starts[i]/4/per);
 const CLEF='M314 801Q300 854 291 906Q282 958 282 1012Q282 1059 288 1100Q295 1142 307 1177Q320 1217 341 1252Q362 1288 386 1311Q409 1334 427 1334Q451 1334 493 1249Q514 1206 524 1156Q534 1106 534 1049Q534 978 515 908Q496 837 460 775Q423 713 372 666L407 498Q422 500 432 501Q442 502 447 502Q508 502 556 468Q604 433 632 377Q661 321 661 254Q661 177 622 116Q582 54 503 25Q508 8 532 -117Q538 -147 541 -164Q544 -182 545 -195Q546 -208 546 -225Q546 -275 522 -314Q497 -354 456 -376Q414 -398 363 -398Q311 -398 271 -378Q231 -359 208 -324Q185 -290 185 -245Q185 -197 212 -165Q238 -133 287 -133Q329 -133 356 -164Q382 -194 382 -236Q382 -272 357 -299Q332 -326 292 -326H282Q308 -365 364 -365Q433 -365 472 -320Q511 -275 511 -205Q511 -188 507 -160Q503 -131 493 -91Q483 -51 478 -25Q472 1 470 12Q436 2 390 2Q304 2 222 52Q142 102 96 184Q50 266 50 361Q50 451 91 530Q132 609 192 675Q253 741 314 801ZM341 826Q364 838 390 870Q416 903 440 945Q464 987 479 1030Q494 1072 494 1106Q494 1142 483 1163Q472 1184 445 1184Q421 1184 398 1162Q376 1140 358 1104Q341 1067 331 1022Q321 977 321 930Q321 898 328 872Q334 846 341 826ZM495 55Q593 97 593 227Q593 270 571 306Q549 341 512 362Q475 383 429 383ZM398 379Q371 373 347 354Q323 334 308 306Q294 279 294 248Q294 223 307 196Q320 170 339 154Q352 142 365 136Q380 129 380 123Q380 120 370 117Q332 126 302 151Q271 176 254 212Q236 247 236 287Q236 330 254 370Q271 410 302 442Q334 474 374 490L345 641Q229 547 174 456Q120 366 120 277Q120 212 154 156Q188 100 247 66Q306 31 380 31Q400 31 420 35Q441 39 464 45Z';
-function load(){stop();notes=q(T[S.song][1]);$('song').value=S.song;let b=0;starts=notes.map(n=>{const s=b;b+=n[1];return s});draw();$('staff').scrollTo(0,0);mark(0);$('msg').textContent='Such dir einen Modus aus.'}
+function load(){stop();notes=q(T[S.song][1]);$('song').value=S.song;let b=0;starts=notes.map(n=>{const s=b;b+=n[1];return s});draw();$('staff').scrollTo(0,0);mark(0);$('msg').textContent='Töne: '+[...new Set(notes.map(n=>n[0]))].filter(k=>k!='R').sort((a,b)=>N[a][1]-N[b][1]).map(full).join(', ')}
 function draw(){const W=$('staff').clientWidth;if(!W||!notes.length)return;const li=notes.length-1,tot=starts[li]+notes[li][1],bars=Math.ceil(tot/4),wide=innerWidth>=700;
  X0=50;per=wide?Math.min(bars,Math.max(1,Math.floor((W-X0-12)/176))):bars;BW=wide?Math.min(84,(W-X0-12)/(per*4)):58;RH=wide?146:134;
  const rows=Math.ceil(bars/per),w=wide?W:X0+tot*BW+16;let h=`<svg width="${w}" height="${rows*RH}" role="img" aria-label="Noten: ${T[S.song][0]}">`;
